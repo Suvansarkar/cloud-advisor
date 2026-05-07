@@ -1,0 +1,6 @@
+node_modules/
+.env
+pricing.db
+pricing.db-wal
+pricing.db-shm
+dist/
